@@ -259,6 +259,7 @@ MCP servers related to Knowledge & Memory
 MCP servers related to Location Services
 
 - [Google Maps](https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps) - Location services, directions, and place details
+- [GMapsScraper MCP](https://github.com/gmapsscraper/gmapsscraper-mcp) - Extract Google Maps business leads (names, phones, emails, ratings) for Claude, Cursor, or any MCP client. Product: https://gmapsscraper.io
 - [Forecast](https://github.com/Mito-Ya-Baraka/forecast-mcp-server) - A MCP server to get weather forecast data
 
 ## Marketing
