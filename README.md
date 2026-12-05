@@ -81,6 +81,7 @@ MCP servers related to Art & Culture
 - [Blender](https://github.com/ahujasid/blender-mcp) - Blender integration allowing prompt enabled 3D scene creation, modeling and manipulation
 - [Genius](https://github.com/Mito-Ya-Baraka/genius-mcp-server) - A MCP server to interact with Genius API for song lyrics and annotations
 
+- [ViralForge](https://github.com/fendouai/ViralForge) - Analyze local video structure and export editable VFML projects through a local stdio MCP server.
 ## Browser Automation
 
 MCP servers related to Browser Automation
