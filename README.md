@@ -71,6 +71,7 @@ MCP servers related to AI Services
 - [Fal](https://github.com/fal-ai/fal-mcp) - Run AI models on fal.ai
 - [Gemini](https://github.com/Mito-Ya-Baraka/gemini-mcp-server) - A MCP server to interact with Google's Gemini API
 - [Hugging Face](https://github.com/Mito-Ya-Baraka/huggingface-mcp-server) - A MCP server to interact with Hugging Face API
+- [Plot Party](https://github.com/kayee-rgb/plot-party-mcp) - Official remote MCP server (https://plotparty.ai/mcp) for generating storyboards, character-consistent AI video shots, images, and audio in Plot Party
 
 ## Art & Culture
 
@@ -397,6 +398,7 @@ MCP servers related to Social Media
 
 - [Bluesky](https://github.com/keturiosakys/bluesky-context-server) - Integrates with Bluesky API to query and search feeds and posts
 - [TikTok](https://github.com/Seym0n/tiktok-mcp) - TikTok integration for getting post details and video subtitles
+- [TokPortal](https://github.com/tokportal/tokportal-mcp) - Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) - Approval-first social content adaptation, scheduling, and publishing through a remote MCP server and API
 
 ## System Automation
