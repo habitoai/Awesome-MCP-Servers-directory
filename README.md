@@ -72,6 +72,7 @@ MCP servers related to AI Services
 - [Gemini](https://github.com/Mito-Ya-Baraka/gemini-mcp-server) - A MCP server to interact with Google's Gemini API
 - [Hugging Face](https://github.com/Mito-Ya-Baraka/huggingface-mcp-server) - A MCP server to interact with Hugging Face API
 - [Plot Party](https://github.com/kayee-rgb/plot-party-mcp) - Official remote MCP server (https://plotparty.ai/mcp) for generating storyboards, character-consistent AI video shots, images, and audio in Plot Party
+- [Impact Relay](https://impact-relay.com/docs/mcp) - Hosted remote MCP servers (Streamable HTTP, `https://api.impact-relay.com/mcp/<server>`) for web search and research, image and video generation, Firecrawl and Context7, paid per call from one Impact Relay API key
 
 ## Art & Culture
 
