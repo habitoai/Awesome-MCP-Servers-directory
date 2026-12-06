@@ -48,6 +48,7 @@ MCP servers related to AI Services
 - [HuggingFace Spaces](https://github.com/evalstate/mcp-hfspace) - Server for using HuggingFace Spaces, supporting Images, Audio, Text and more. Claude Desktop mode for ease-of-use
 - [Gemsuite](https://github.com/PV-Bhat/gemsuite-mcp) - The ultimate open-source server for advanced Gemini API interaction with MCP, intelligently selects models
 - [PiAPI](https://github.com/apinetwork/piapi-mcp-server) - PiAPI MCP server makes user able to generate media content with Midjourney/Flux/Kling/Hunyuan/Udio/Trellis directly from Claude or any other MCP-compatible apps
+- [Kling AI](https://github.com/klingai-tech/claude-plugin) - Official Kling AI (Global) remote OAuth 2.1 Streamable HTTP MCP server (`https://kling.ai/mcp/plugin`) and MIT agent skills for text-to-video, image-to-video, omni-reference, and motion-controlled media generation
 - [mcp-client](https://github.com/rakesh-eltropy/mcp-client) - MCP REST API and CLI client for interacting with MCP servers, supports OpenAI, Claude, Gemini, Ollama etc.
 - [MCP-Bridge](https://github.com/SecretiveShell/MCP-Bridge) - An openAI middleware proxy to use MCP in any existing openAI compatible client
 - [gpt-computer-assistant](https://github.com/Upsonic/gpt-computer-assistant) - Dockerized MCP client with Anthropic, OpenAI and Langchain
