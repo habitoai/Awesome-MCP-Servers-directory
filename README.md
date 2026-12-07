@@ -338,6 +338,7 @@ MCP servers related to Other Tools and Integrations
 - [Drupal](https://github.com/Omedia/mcp-server-drupal) - Server for interacting with Drupal using STDIO transport layer
 - [Ergo Blockchain MCP](https://github.com/marctheshark3/ergo-mcp) - An MCP server to integrate Ergo Blockchain Node and Explorer APIs for checking address balances, analyzing transactions, viewing transaction history, performing forensic analysis of addresses, searching for tokens, and monitoring network status
 - [Eunomia](https://github.com/whataboutyou-ai/eunomia-MCP-server) - Extension of the Eunomia framework that connects Eunomia instruments with MCP servers
+- [Eventtia](https://github.com/Eventtia/connect-mcp-server) - Official remote MCP server (OAuth 2.1, Streamable HTTP) to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia
 - [EVM MCP Server](https://github.com/mcpdotdirect/evm-mcp-server) - Comprehensive blockchain services for 30+ EVM networks, supporting native tokens, ERC20, NFTs, smart contracts, transactions, and ENS resolution
 - [Excel](https://github.com/jmorganca/excel-mcp) - Interact with Excel files stored locally or in OneDrive
 - [Fitbit](https://github.com/Mito-Ya-Baraka/fitbit-mcp-server) - A MCP server to interact with Fitbit API
