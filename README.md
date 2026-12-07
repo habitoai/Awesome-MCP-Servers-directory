@@ -362,6 +362,7 @@ MCP servers related to Research & Data
 - [Octagon](https://github.com/OctagonAI/octagon-mcp-server) - Deliver real-time investment research with extensive private and public market data
 - [Perplexity](https://github.com/ppl-ai/modelcontextprotocol) - An MCP server that connects to Perplexity's Sonar API, enabling real-time web-wide research in conversational AI
 - [Dappier](https://github.com/DappierAI/dappier-mcp) - Connect LLMs to real-time, rights-cleared, proprietary data from trusted sources. Access specialized models for Real-Time Web Search, News, Sports, Financial Data, Crypto, and premium publisher content
+- [DC Hub](https://github.com/azmartone67/dchub-mcp-server) - Remote MCP server (https://dchub.cloud/mcp) and the orchestration layer for data center and energy intelligence. Find power. Find land. Find fiber. Find capacity.
 
 ## Search
 
