@@ -230,6 +230,7 @@ MCP servers related to Finance
 - [Financial Datasets](https://github.com/financial-datasets/mcp-server) - Stock market API made for AI agents
 - [Ramp](https://github.com/ramp-public/ramp-mcp) - Interact with Ramp's Developer API to run analysis on your spend and gain insights leveraging LLMs
 - [Stripe](https://github.com/stripe/agent-toolkit) - Interact with Stripe API
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - Keyless hosted docs MCP and Ed25519 prepaid spend MCP (zero crypto-withdrawal endpoints) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards
 - [AlphaVantage](https://github.com/calvernaz/alphavantage) - MCP server for stock market data API AlphaVantage
 - [Base Free USDC Transfer](https://github.com/magnetai/mcp-free-usdc-transfer) - Send USDC on Base for free using Claude AI! Built with Coinbase CDP
 - [coin_api_mcp](https://github.com/longmans/coin_api_mcp) - Provides access to coinmarketcap cryptocurrency data
