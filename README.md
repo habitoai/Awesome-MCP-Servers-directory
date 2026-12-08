@@ -72,6 +72,7 @@ MCP servers related to AI Services
 - [Gemini](https://github.com/Mito-Ya-Baraka/gemini-mcp-server) - A MCP server to interact with Google's Gemini API
 - [Hugging Face](https://github.com/Mito-Ya-Baraka/huggingface-mcp-server) - A MCP server to interact with Hugging Face API
 - [Plot Party](https://github.com/kayee-rgb/plot-party-mcp) - Official remote MCP server (https://plotparty.ai/mcp) for generating storyboards, character-consistent AI video shots, images, and audio in Plot Party
+- [Vidmoat](https://developer.vidmoat.com/developer) - Hosted AI video editor with a remote MCP server (https://api.vidmoat.com/api/mcp, Streamable HTTP): agents import footage, apply timeline edits on a real multi-track timeline, preview frames and render MP4s. Recipes and examples: https://github.com/fredabila/vidmoat-recipes
 
 ## Art & Culture
 
