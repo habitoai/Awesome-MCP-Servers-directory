@@ -267,6 +267,7 @@ MCP servers related to Location Services
 MCP servers related to Marketing
 
 - [Audiense Insights](https://github.com/AudienseCo/mcp-audiense-insights) - Marketing insights and audience analysis from Audiense reports, covering demographic, cultural, influencer, and content engagement analysis
+- [Revenue Scout MCP](https://github.com/akii-technologies/revenue-scout-plugins) - Review relevant public social conversations and prospect records, and prepare reply drafts with user-authorized OAuth access.
 
 ## Monitoring
 
