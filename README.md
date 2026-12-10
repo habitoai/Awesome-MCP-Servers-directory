@@ -106,6 +106,7 @@ MCP servers related to Cloud Platforms
 - [AWS Cost Explorer](https://github.com/aarora79/aws-cost-explorer-mcp-server) - Optimize your AWS spend (including Amazon Bedrock spend) with this MCP server by examining spend across regions, services, instance types and foundation models
 - [AWS Resources Operations](https://github.com/baryhuang/mcp-server-aws-resources-python) - Run generated python code to securely query or modify any AWS resources supported by boto3
 - [Cloudinary](https://github.com/felores/cloudinary-mcp-server) - Cloudinary Model Context Protocol Server to upload media to Cloudinary and get back the media link and details
+- [Rixl](https://github.com/rixlhq/skills) - Official read-only MCP server and AI agent skills for Rixl media infrastructure — search API endpoints and query videos, images, feeds, analytics, and project resources
 
 ## Cloud Storage
 
