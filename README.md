@@ -385,6 +385,7 @@ MCP servers related to Search
 - [Discourse](https://github.com/AshDevFr/discourse-mcp-server) - A MCP server to search Discourse posts on a Discourse forum
 - [Elasticsearch](https://github.com/cr7258/elasticsearch-mcp-server) - MCP server implementation that provides Elasticsearch interaction
 - [Typesense](https://github.com/suhail-ak-s/mcp-typesense-server) - A Model Context Protocol (MCP) server implementation that provides AI models with access to Typesense search capabilities. This server enables LLMs to discover, search, and analyze data stored in Typesense collections
+- [SF Tech Events (Luma)](https://github.com/KishSiva/luma-events-mcp) - Remote, read-only server to search upcoming San Francisco tech events from Luma by keyword, topic, date and price. No API key
 
 ## Security
 
