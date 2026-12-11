@@ -72,6 +72,7 @@ MCP servers related to AI Services
 - [Gemini](https://github.com/Mito-Ya-Baraka/gemini-mcp-server) - A MCP server to interact with Google's Gemini API
 - [Hugging Face](https://github.com/Mito-Ya-Baraka/huggingface-mcp-server) - A MCP server to interact with Hugging Face API
 - [Plot Party](https://github.com/kayee-rgb/plot-party-mcp) - Official remote MCP server (https://plotparty.ai/mcp) for generating storyboards, character-consistent AI video shots, images, and audio in Plot Party
+- [MartLLM](https://github.com/al-global-tech/martllm) - Official remote MCP server (https://api.martllm.com/mcp) with one API key for 660 AI models: make videos, pictures, music, speech and text from any app or agent
 
 ## Art & Culture
 
