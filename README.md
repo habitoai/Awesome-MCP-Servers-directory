@@ -266,6 +266,7 @@ MCP servers related to Location Services
 
 MCP servers related to Marketing
 
+- [Leadsets](https://github.com/leadsets/leadsets-mcp) - Hosted remote MCP server (https://mcp.leadsets.ai) for B2B people and company search, contact enrichment, work-email verification and company/jobs page scraping
 - [Audiense Insights](https://github.com/AudienseCo/mcp-audiense-insights) - Marketing insights and audience analysis from Audiense reports, covering demographic, cultural, influencer, and content engagement analysis
 
 ## Monitoring
