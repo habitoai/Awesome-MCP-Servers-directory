@@ -267,6 +267,7 @@ MCP servers related to Location Services
 MCP servers related to Marketing
 
 - [Audiense Insights](https://github.com/AudienseCo/mcp-audiense-insights) - Marketing insights and audience analysis from Audiense reports, covering demographic, cultural, influencer, and content engagement analysis
+- [Lead Scorer MCP](https://github.com/nymphar-ai/lead-scorer-plugin) - Connect an AI agent to a shared marketing and sales workspace to monitor market conversations, schedule approved LinkedIn posts, qualify prospects, and track opportunities.
 
 ## Monitoring
 
