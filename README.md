@@ -356,6 +356,7 @@ MCP servers related to Research & Data
 
 - [Vectorize](https://github.com/vectorize-io/vectorize-mcp-server/) - Vectorize MCP server for advanced retrieval, Private Deep Research, Anything-to-Markdown file extraction and text chunking
 - [PBS API](https://github.com/matthewdcage/pbs-mcp-server) - Access Australian Pharmaceutical Benefits Scheme data for medicine information, pricing, and availability. Built with Python and FastAPI
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) offering 8-language medical reference search, a 2-level medical knowledge graph, 37 stateless clinical calculators, and 5 installable `SKILL.md` agent skills
 - [Fathom Analytics](https://github.com/mackenly/mcp-fathom-analytics) - Access and analyze Fathom Analytics data and reports
 - [AWS KB Retrieval](https://github.com/modelcontextprotocol/servers/blob/main/src/aws-kb-retrieval-server) - Retrieval from AWS Knowledge Base using Bedrock Agent Runtime
 - [Bankless Onchain](https://github.com/bankless/onchain-mcp) - Query Onchain data, like ERC20 tokens, transaction history, smart contract state
