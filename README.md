@@ -362,6 +362,7 @@ MCP servers related to Research & Data
 - [Octagon](https://github.com/OctagonAI/octagon-mcp-server) - Deliver real-time investment research with extensive private and public market data
 - [Perplexity](https://github.com/ppl-ai/modelcontextprotocol) - An MCP server that connects to Perplexity's Sonar API, enabling real-time web-wide research in conversational AI
 - [Dappier](https://github.com/DappierAI/dappier-mcp) - Connect LLMs to real-time, rights-cleared, proprietary data from trusted sources. Access specialized models for Real-Time Web Search, News, Sports, Financial Data, Crypto, and premium publisher content
+- [DepositRefundKit](https://github.com/dominiclifuchun-cell/security-deposit-rules) - Free remote MCP for US security-deposit return rules, deadlines, tenant repair rights, and judgment-collection info across 50 states and DC
 
 ## Search
 
