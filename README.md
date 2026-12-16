@@ -131,6 +131,7 @@ MCP servers related to Communication
 - [Email](https://github.com/Shy2593666979/mcp-server-email) - This server enables users to send emails through various email providers, including Gmail, Outlook, Yahoo, Sina, Sohu, 126, 163, and QQ Mail. It also supports attaching files from specified directories, making it easy to upload attachments along with the email content
 - [Discord](https://github.com/v-3/discordmcp) - A MCP server to connect to Discord guilds through a bot and read and write messages in channels
 - [Gmail](https://github.com/Mito-Ya-Baraka/gmail-mcp-server) - A MCP server to interact with Gmail API
+- [USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp) - Zero-API-key remote Streamable HTTP (`https://mcpmails.com/mcp/physical`) and stdio MCP server (17 tools) for sending real USPS First-Class letters ($2.49), Handwritten Letters ($5.99), Certified Mail with Electronic Return Receipt ($12.99), photo postcards ($1.99), and EDDM drops via 1-click Stripe Checkout or HTTP x402 Base USDC
 
 ## Customer Data Platforms
 
