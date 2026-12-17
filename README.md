@@ -242,6 +242,7 @@ MCP servers related to Gaming
 
 - [Unity3d Game Engine](https://github.com/CoderGamester/mcp-unity) - MCP Server to control and interact with Unity3d Game Engine for game development
 - [Habitica](https://github.com/Mito-Ya-Baraka/habitica-mcp-server) - A MCP server to interact with Habitica API
+- [Vodka GTA MCP](https://github.com/lpm-ai/vodkagta-mcp) - Local read-only MCP server for VODKA GTA VI PC compatibility: hardware checks, 36 GPU guides, audio/shader/save troubleshooting, SHA-256 verification and frame-time analysis.
 
 ## Knowledge & Memory
 
