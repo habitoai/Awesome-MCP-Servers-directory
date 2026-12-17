@@ -251,6 +251,7 @@ MCP servers related to Knowledge & Memory
 - [Qdrant](https://github.com/qdrant/mcp-server-qdrant/) - Implement semantic memory layer on top of the Qdrant vector search engine
 - [Rember](https://github.com/rember/rember-mcp) - Create spaced repetition flashcards in Rember to remember anything you learn in your chats
 - [Basic Memory](https://github.com/basicmachines-co/basic-memory) - Local-first knowledge management system that builds a semantic graph from Markdown files, enabling persistent memory across conversations with LLMs
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted memory server that coding agents share, with memories linked to code and flagged when that code changes, plus a code index and document search
 - [cognee-mcp](https://github.com/topoteretes/cognee/tree/main/cognee-mcp) - GraphRAG memory server with customizable ingestion, data processing and search
 - [DevRev](https://github.com/kpsunil97/devrev-mcp-server) - An MCP server to integrate with DevRev APIs to search through your DevRev Knowledge Graph where objects can be imported from diff. sources
 - [Freebase](https://github.com/Mito-Ya-Baraka/freebase-mcp-server) - A MCP server to interact with Freebase, a large collaborative knowledge base
