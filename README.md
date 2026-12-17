@@ -114,6 +114,7 @@ MCP servers related to Cloud Storage
 - [Google Drive](https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive) - File access and search capabilities for Google Drive
 - [Box](https://github.com/hmk/box-mcp-server) - File access and search for Box
 - [AWS S3](https://github.com/aws-samples/sample-mcp-server-s3) - A sample MCP server for AWS S3 that flexibly fetches objects from S3 such as PDF documents
+- [AnyShare](https://anyshare.ai/mcp) - Hosted MCP server that turns a file, folder or zip into a shareable page and returns the link
 
 ## Command Line
 
