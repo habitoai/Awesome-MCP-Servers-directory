@@ -235,6 +235,7 @@ MCP servers related to Finance
 - [coin_api_mcp](https://github.com/longmans/coin_api_mcp) - Provides access to coinmarketcap cryptocurrency data
 - [crypto-feargreed-mcp](https://github.com/kukapay/crypto-feargreed-mcp) - Providing real-time and historical Crypto Fear & Greed Index data
 - [cryptopanic-mcp-server](https://github.com/kukapay/cryptopanic-mcp-server) - Providing latest cryptocurrency news to AI agents, powered by CryptoPanic
+- [CalculatorLib](https://calculatorlib.com/mcp/docs) - Hosted remote MCP server (Streamable HTTP, `https://calculatorlib.com/mcp`, no auth required) to search and run 8,000+ calculators (loans, tax, payroll, health, math), convert units in 67 categories and solve math step by step; results include the formula with your values
 
 ## Gaming
 
