@@ -375,6 +375,7 @@ MCP servers related to Search
 - [Search1API](https://github.com/fatwang2/search1api-mcp) - Search and crawl in one API
 - [Google News](https://github.com/ChanMeng666/server-google-news) - Google News search capabilities with automatic topic categorization and multi-language support via SerpAPI integration
 - [NPM Search](https://github.com/btwiuse/npm-search-mcp-server) - Search for npm packages
+- [PlugMCP](https://github.com/plugmcp-ai/plugmcp-mcp) - Search the PlugMCP directory of MCP servers and agent skills, compare servers, and get the install config for your client
 - [Graphlit](https://github.com/graphlit/graphlit-mcp-server) - Ingest anything from Slack to Gmail to podcast feeds, in addition to web crawling, into a searchable Graphlit project
 - [Inkeep](https://github.com/inkeep/mcp-server-python) - RAG Search over your content powered by Inkeep
 - [Kagi Search](https://github.com/kagisearch/kagimcp) - Search the web using Kagi's search API
