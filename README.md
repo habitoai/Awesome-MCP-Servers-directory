@@ -390,6 +390,7 @@ MCP servers related to Search
 
 MCP servers related to Security
 
+- [agent-undo](https://github.com/ridloabelian/agent-undo) - MIT-licensed local TypeScript/Node.js 22+ transactional firewall and MCP proxy (`stdio`/HTTP) with YAML/JSON policy enforcement, spend/mutation caps, grace-window pre-execution cancellation with dry-run diffs, post-execution compensating rollback for supported adapters and reversible operations, and a SHA-256 hash-chained SQLite audit log.
 - [Descope](https://github.com/descope-sample-apps/descope-mcp-server) - An MCP server to integrate with Descope to search audit logs, manage users, and more
 
 ## Social Media
