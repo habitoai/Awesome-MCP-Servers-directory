@@ -254,6 +254,7 @@ MCP servers related to Knowledge & Memory
 - [cognee-mcp](https://github.com/topoteretes/cognee/tree/main/cognee-mcp) - GraphRAG memory server with customizable ingestion, data processing and search
 - [DevRev](https://github.com/kpsunil97/devrev-mcp-server) - An MCP server to integrate with DevRev APIs to search through your DevRev Knowledge Graph where objects can be imported from diff. sources
 - [Freebase](https://github.com/Mito-Ya-Baraka/freebase-mcp-server) - A MCP server to interact with Freebase, a large collaborative knowledge base
+- [Enhanciar](https://github.com/enhanciar/enhanciar-mcp) - Hosted remote MCP server that answers from your Slack, Gmail, Notion and Drive with the source, then drafts the reply or ticket for you to approve. Paid, needs an API key
 
 ## Location Services
 
