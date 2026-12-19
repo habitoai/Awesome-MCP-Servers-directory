@@ -235,6 +235,7 @@ MCP servers related to Finance
 - [coin_api_mcp](https://github.com/longmans/coin_api_mcp) - Provides access to coinmarketcap cryptocurrency data
 - [crypto-feargreed-mcp](https://github.com/kukapay/crypto-feargreed-mcp) - Providing real-time and historical Crypto Fear & Greed Index data
 - [cryptopanic-mcp-server](https://github.com/kukapay/cryptopanic-mcp-server) - Providing latest cryptocurrency news to AI agents, powered by CryptoPanic
+- [Unhidea Research MCP](https://github.com/lijiumixin/unhidea-research-mcp) - Strictly read-only remote Streamable HTTP MCP v2.0 server (`https://mcp.unhidea.com/mcp`) with 11 tools and 8 workflow prompts for institutional research commentary, multi-bank briefings, live market flash, calendars, U.S. Congress trades, and SPX options stress
 
 ## Gaming
 
