@@ -41,6 +41,8 @@ Model Context Protocol (MCP) servers are interfaces that allow AI models to inte
 
 ## AI Services
 
+- [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) - Read-only model, pricing and documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separately prepaid.
+
 MCP servers related to AI Services
 
 - [OpenAI](https://github.com/pierrebrunelle/mcp-server-openai) - Query OpenAI models directly from Claude using MCP protocol
