@@ -362,6 +362,7 @@ MCP servers related to Research & Data
 - [Octagon](https://github.com/OctagonAI/octagon-mcp-server) - Deliver real-time investment research with extensive private and public market data
 - [Perplexity](https://github.com/ppl-ai/modelcontextprotocol) - An MCP server that connects to Perplexity's Sonar API, enabling real-time web-wide research in conversational AI
 - [Dappier](https://github.com/DappierAI/dappier-mcp) - Connect LLMs to real-time, rights-cleared, proprietary data from trusted sources. Access specialized models for Real-Time Web Search, News, Sports, Financial Data, Crypto, and premium publisher content
+- [DataToll](https://github.com/ByKite/datatoll-mcp) - Free remote MCP server (https://datatoll.app/mcp) and npx package querying 8 public commercial data sources: Google Ads creatives, ATS job boards (Greenhouse, Ashby, Lever, SmartRecruiters), Shopify product catalogs, YouTube transcripts, App Store and Google Play reviews, Google Patents, public Telegram channels, and UK Companies House records
 
 ## Search
 
