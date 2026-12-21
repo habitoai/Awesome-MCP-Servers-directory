@@ -267,6 +267,7 @@ MCP servers related to Location Services
 MCP servers related to Marketing
 
 - [Audiense Insights](https://github.com/AudienseCo/mcp-audiense-insights) - Marketing insights and audience analysis from Audiense reports, covering demographic, cultural, influencer, and content engagement analysis
+- [B2B Influencers](https://b2binfluencer.marketing/for-agents/) - Search B2B newsletters and podcasts by topic and check sponsor and partner mentions with a free, read-only remote MCP server
 
 ## Monitoring
 
