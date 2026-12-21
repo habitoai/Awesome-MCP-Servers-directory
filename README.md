@@ -80,6 +80,7 @@ MCP servers related to Art & Culture
 - [Ableton Live](https://github.com/Simon-Kansara/ableton-live-mcp-server) - An MCP server to control Ableton Live
 - [Blender](https://github.com/ahujasid/blender-mcp) - Blender integration allowing prompt enabled 3D scene creation, modeling and manipulation
 - [Genius](https://github.com/Mito-Ya-Baraka/genius-mcp-server) - A MCP server to interact with Genius API for song lyrics and annotations
+- [Tripo 3D MCP](https://github.com/AceDataCloud/TripoMCP) - Creates 3D models from text, a single image or multiple views and converts the result to formats such as GLTF or OBJ through a metered API.
 
 ## Browser Automation
 
