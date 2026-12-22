@@ -414,7 +414,7 @@ MCP servers related to System Automation
 MCP servers related to Travel & Transportation
 
 - [Airbnb](https://github.com/openbnb-org/mcp-server-airbnb) - Provides tools to search Airbnb and get listing details
-
+- [Expat Radar](https://expatradar.es/mcp-server) - Remote MCP server with structured relocation data for 23 Spanish cities and 13 coasts & islands: cost of living, climate, comparisons, relocation agencies and immigration lawyers.\n
 ## Version Control
 
 MCP servers related to Version Control
