@@ -349,6 +349,7 @@ MCP servers related to Other Tools and Integrations
 - [HackerNews](https://github.com/Mito-Ya-Baraka/hackernews-mcp-server) - A MCP server to interact with HackerNews API
 - [Hacker News](https://github.com/jmorganca/hackernews-mcp) - A MCP server to interact with HackerNews API
 - [Hyper3D](https://github.com/Mito-Ya-Baraka/hyper3d-mcp-server) - A MCP server to interact with Hyper3D API
+- [Forbidden Peach](https://forbiddenpeach.adamland.net/mcp) - Free AI story videos.
 
 ## Research & Data
 
