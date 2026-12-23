@@ -228,6 +228,7 @@ MCP servers related to Finance
 - [Adfin](https://github.com/Adfin-Engineering/mcp-server-adfin) - The only platform you need to get paid - all payments in one place, invoicing and accounting reconciliations
 - [Fewsats](https://github.com/Fewsats/fewsats-mcp) - Enable AI Agents to purchase anything in a secure way using Fewsats
 - [Financial Datasets](https://github.com/financial-datasets/mcp-server) - Stock market API made for AI agents
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) - Free live crypto news wire ranked by market impact, with search, topic pages, a daily AI digest, trading Signals, and a keyless read-only remote MCP server (Streamable HTTP) plus RSS feed
 - [Ramp](https://github.com/ramp-public/ramp-mcp) - Interact with Ramp's Developer API to run analysis on your spend and gain insights leveraging LLMs
 - [Stripe](https://github.com/stripe/agent-toolkit) - Interact with Stripe API
 - [AlphaVantage](https://github.com/calvernaz/alphavantage) - MCP server for stock market data API AlphaVantage
