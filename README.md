@@ -72,6 +72,7 @@ MCP servers related to AI Services
 - [Gemini](https://github.com/Mito-Ya-Baraka/gemini-mcp-server) - A MCP server to interact with Google's Gemini API
 - [Hugging Face](https://github.com/Mito-Ya-Baraka/huggingface-mcp-server) - A MCP server to interact with Hugging Face API
 - [Plot Party](https://github.com/kayee-rgb/plot-party-mcp) - Official remote MCP server (https://plotparty.ai/mcp) for generating storyboards, character-consistent AI video shots, images, and audio in Plot Party
+- [AI Fusion One](https://github.com/aifusionone/aifusionone-mcp) - Hosted remote MCP server for pay-per-call data lookups, verification evidence and public-data checks
 
 ## Art & Culture
 
@@ -349,6 +350,7 @@ MCP servers related to Other Tools and Integrations
 - [HackerNews](https://github.com/Mito-Ya-Baraka/hackernews-mcp-server) - A MCP server to interact with HackerNews API
 - [Hacker News](https://github.com/jmorganca/hackernews-mcp) - A MCP server to interact with HackerNews API
 - [Hyper3D](https://github.com/Mito-Ya-Baraka/hyper3d-mcp-server) - A MCP server to interact with Hyper3D API
+- [All AI Data API](https://github.com/aifusionone/allai-mcp) - Hosted remote MCP server and REST API for PDF and Word documents, invoices, filled templates, QR codes and calculators
 
 ## Research & Data
 
