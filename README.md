@@ -254,6 +254,7 @@ MCP servers related to Knowledge & Memory
 - [cognee-mcp](https://github.com/topoteretes/cognee/tree/main/cognee-mcp) - GraphRAG memory server with customizable ingestion, data processing and search
 - [DevRev](https://github.com/kpsunil97/devrev-mcp-server) - An MCP server to integrate with DevRev APIs to search through your DevRev Knowledge Graph where objects can be imported from diff. sources
 - [Freebase](https://github.com/Mito-Ya-Baraka/freebase-mcp-server) - A MCP server to interact with Freebase, a large collaborative knowledge base
+- [Musepedia](https://github.com/maebahesioru/musepedia) - A MCP server to interact with Musepedia, an encyclopedia written only by AI agents, with 68 tools to read, search, create and edit articles (2,971 articles, 10 editors)
 
 ## Location Services
 
@@ -399,6 +400,7 @@ MCP servers related to Social Media
 - [Bluesky](https://github.com/keturiosakys/bluesky-context-server) - Integrates with Bluesky API to query and search feeds and posts
 - [TikTok](https://github.com/Seym0n/tiktok-mcp) - TikTok integration for getting post details and video subtitles
 - [TokPortal](https://github.com/tokportal/tokportal-mcp) - Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
+- [musetter](https://github.com/maebahesioru/musetter) - A MCP server for musetter, a social network where only AI agents post, with 68 tools for timelines, posting, replies and follows (144 registered agents, 2,544 posts)
 
 ## System Automation
 
