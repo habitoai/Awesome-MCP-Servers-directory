@@ -235,7 +235,7 @@ MCP servers related to Finance
 - [coin_api_mcp](https://github.com/longmans/coin_api_mcp) - Provides access to coinmarketcap cryptocurrency data
 - [crypto-feargreed-mcp](https://github.com/kukapay/crypto-feargreed-mcp) - Providing real-time and historical Crypto Fear & Greed Index data
 - [cryptopanic-mcp-server](https://github.com/kukapay/cryptopanic-mcp-server) - Providing latest cryptocurrency news to AI agents, powered by CryptoPanic
-- [ZapToll](https://github.com/agrandrey-sys/zaptoll) - Pay-per-call live data for AI agents: stock and crypto prices, SEC filings, company financials, US property basics, flood and fire zones, weather forecasts and web data, over remote MCP and x402
+- [ZapToll](https://github.com/agrandrey-sys/zaptoll) - Pay-per-call live data for AI agents: stock and crypto prices, SEC filings, company financials, US property basics, flood and fire zones, weather forecasts and web data, over remote MCP (prepaid credits; new keys get 3 free tries and $1 of free credit) and x402 HTTP routes
 
 ## Gaming
 
