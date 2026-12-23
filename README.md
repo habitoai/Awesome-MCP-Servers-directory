@@ -136,6 +136,7 @@ MCP servers related to Communication
 
 MCP servers related to Customer Data Platforms
 
+- [Autotouch AI](https://github.com/Autotouch-AI/autotouch-mcp) - Hosted Streamable HTTP MCP server (OAuth) for B2B account research, 5-provider verified email and mobile enrichment, Research Tables, CRM sync, and multichannel sales sequences
 - [HubSpot](https://github.com/Mito-Ya-Baraka/hubspot-mcp-server) - A MCP server to interact with HubSpot API
 
 ## Data Science Tools
