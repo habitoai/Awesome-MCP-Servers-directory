@@ -267,6 +267,7 @@ MCP servers related to Location Services
 MCP servers related to Marketing
 
 - [Audiense Insights](https://github.com/AudienseCo/mcp-audiense-insights) - Marketing insights and audience analysis from Audiense reports, covering demographic, cultural, influencer, and content engagement analysis
+- [LinkedCamp](https://github.com/LinkedCamp/linkedcamp-mcp) - Remote MCP server for LinkedIn and email outreach: campaigns, sequences, leads, unified inbox and analytics
 
 ## Monitoring
 
