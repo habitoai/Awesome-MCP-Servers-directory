@@ -279,6 +279,7 @@ MCP servers related to Monitoring
 - [Logfire](https://github.com/pydantic/logfire-mcp) - Provides access to OpenTelemetry traces and metrics through Logfire
 - [Raygun](https://github.com/MindscapeHQ/mcp-server-raygun) - Interact with your crash reporting and real using monitoring data on your Raygun account
 - [GenAI Observability](https://github.com/Mito-Ya-Baraka/genai-observability-mcp-server) - A MCP server to monitor and observe GenAI applications
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) - Exposes measurements and evidence metadata for AI outputs through MCP; requires a NeoMundi API key.
 
 ## Note Taking
 
