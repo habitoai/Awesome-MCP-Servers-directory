@@ -213,7 +213,7 @@ MCP servers related to Developer Tools
 - [code-executor](https://github.com/bazinga012/mcp_code_executor) - An MCP server that allows LLMs to execute Python code within a specified Conda environment
 - [code-sandbox-mcp](https://github.com/Automata-Labs-team/code-sandbox-mcp) - An MCP server to create secure code sandbox environment for executing code within Docker containers
 - [Figma](https://github.com/Figma-Linux/figma-mcp-server) - A server that allows Claude to interact with Figma files
-
+- [Hadj Studio Automation Audit Suite](https://apify.com/hadj_studio/hadj-studio-automation-audit-suite) - Production automation audit suite & Apify MCP Server for Shopify/Google Merchant Center SEO, Supabase PostgreSQL RLS security, HubSpot/GoHighLevel CRM lead deduplication, and n8n workflow JSON checks.
 ## File Systems
 
 MCP servers related to File Systems
