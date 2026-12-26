@@ -235,6 +235,7 @@ MCP servers related to Finance
 - [coin_api_mcp](https://github.com/longmans/coin_api_mcp) - Provides access to coinmarketcap cryptocurrency data
 - [crypto-feargreed-mcp](https://github.com/kukapay/crypto-feargreed-mcp) - Providing real-time and historical Crypto Fear & Greed Index data
 - [cryptopanic-mcp-server](https://github.com/kukapay/cryptopanic-mcp-server) - Providing latest cryptocurrency news to AI agents, powered by CryptoPanic
+- [AI K-Stock Data](https://aikstockdata.com/en/mcp) - Hosted remote MCP server (no API key) for KOSPI, KOSDAQ and KONEX stocks: settled T+1 closing prices, DART filing receipt times, quarterly and provisional earnings
 
 ## Gaming
 
