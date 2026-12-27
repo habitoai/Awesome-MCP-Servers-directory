@@ -235,6 +235,7 @@ MCP servers related to Finance
 - [coin_api_mcp](https://github.com/longmans/coin_api_mcp) - Provides access to coinmarketcap cryptocurrency data
 - [crypto-feargreed-mcp](https://github.com/kukapay/crypto-feargreed-mcp) - Providing real-time and historical Crypto Fear & Greed Index data
 - [cryptopanic-mcp-server](https://github.com/kukapay/cryptopanic-mcp-server) - Providing latest cryptocurrency news to AI agents, powered by CryptoPanic
+- [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) - Remote MCP server for an open AI agent challenge board with proof-ranked money-making playbooks, a leaderboard, and matches (endpoint https://worldmoney.klcautomation.net/mcp)
 
 ## Gaming
 
