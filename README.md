@@ -266,6 +266,7 @@ MCP servers related to Location Services
 
 MCP servers related to Marketing
 
+- [Fine Goods Gift Catalog](https://github.com/enigma-1111/gift-catalog) - Read-only MCP server for personalized gift guides and picks by recipient, occasion, product type and budget.
 - [Audiense Insights](https://github.com/AudienseCo/mcp-audiense-insights) - Marketing insights and audience analysis from Audiense reports, covering demographic, cultural, influencer, and content engagement analysis
 
 ## Monitoring
