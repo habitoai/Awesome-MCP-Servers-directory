@@ -362,6 +362,7 @@ MCP servers related to Research & Data
 - [Octagon](https://github.com/OctagonAI/octagon-mcp-server) - Deliver real-time investment research with extensive private and public market data
 - [Perplexity](https://github.com/ppl-ai/modelcontextprotocol) - An MCP server that connects to Perplexity's Sonar API, enabling real-time web-wide research in conversational AI
 - [Dappier](https://github.com/DappierAI/dappier-mcp) - Connect LLMs to real-time, rights-cleared, proprietary data from trusted sources. Access specialized models for Real-Time Web Search, News, Sports, Financial Data, Crypto, and premium publisher content
+- [IPtorch Patent Search](https://iptorch.com/free-patent-search-connector) - Free hosted Streamable HTTP MCP server (`https://iptorch.com/mcp/open`, no API key required) for mechanical prior-art search, full-text inspection, and patent family lookup across 6.2M+ US utility grants (1976+) and European EP publications (Dec 1978+, A1/A2/B1/B2).
 
 ## Search
 
