@@ -354,6 +354,7 @@ MCP servers related to Other Tools and Integrations
 
 MCP servers related to Research & Data
 
+- [Altworthy](https://altworthy.com/agents) - Look up the companies behind software products and compare pricing, licensing and ownership using dated sources.
 - [Vectorize](https://github.com/vectorize-io/vectorize-mcp-server/) - Vectorize MCP server for advanced retrieval, Private Deep Research, Anything-to-Markdown file extraction and text chunking
 - [PBS API](https://github.com/matthewdcage/pbs-mcp-server) - Access Australian Pharmaceutical Benefits Scheme data for medicine information, pricing, and availability. Built with Python and FastAPI
 - [Fathom Analytics](https://github.com/mackenly/mcp-fathom-analytics) - Access and analyze Fathom Analytics data and reports
