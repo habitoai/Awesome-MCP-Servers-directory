@@ -360,6 +360,7 @@ MCP servers related to Research & Data
 - [AWS KB Retrieval](https://github.com/modelcontextprotocol/servers/blob/main/src/aws-kb-retrieval-server) - Retrieval from AWS Knowledge Base using Bedrock Agent Runtime
 - [Bankless Onchain](https://github.com/bankless/onchain-mcp) - Query Onchain data, like ERC20 tokens, transaction history, smart contract state
 - [Octagon](https://github.com/OctagonAI/octagon-mcp-server) - Deliver real-time investment research with extensive private and public market data
+- [Outscraper](https://github.com/outscraper/outscraper-mcp-server) - Searches business listings, extracts Google Maps places and reviews, and enriches company data through a hosted MCP endpoint or a local Node bridge.
 - [Perplexity](https://github.com/ppl-ai/modelcontextprotocol) - An MCP server that connects to Perplexity's Sonar API, enabling real-time web-wide research in conversational AI
 - [Dappier](https://github.com/DappierAI/dappier-mcp) - Connect LLMs to real-time, rights-cleared, proprietary data from trusted sources. Access specialized models for Real-Time Web Search, News, Sports, Financial Data, Crypto, and premium publisher content
 
