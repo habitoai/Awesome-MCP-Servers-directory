@@ -267,6 +267,7 @@ MCP servers related to Location Services
 MCP servers related to Marketing
 
 - [Audiense Insights](https://github.com/AudienseCo/mcp-audiense-insights) - Marketing insights and audience analysis from Audiense reports, covering demographic, cultural, influencer, and content engagement analysis
+- [SMM RED MCP](https://github.com/myRed-orbit/smm-red-mcp) - Remote MCP server for the SMM services catalog, Market Stability Index, and Digital Store quotes.
 
 ## Monitoring
 
