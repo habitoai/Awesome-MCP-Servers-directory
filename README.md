@@ -267,6 +267,7 @@ MCP servers related to Location Services
 MCP servers related to Marketing
 
 - [Audiense Insights](https://github.com/AudienseCo/mcp-audiense-insights) - Marketing insights and audience analysis from Audiense reports, covering demographic, cultural, influencer, and content engagement analysis
+- [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Hosted OAuth MCP server for querying and comparing marketing performance across connected advertising, web analytics, and CRM sources. Requires an Improvado account.
 
 ## Monitoring
 
