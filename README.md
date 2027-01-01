@@ -213,6 +213,7 @@ MCP servers related to Developer Tools
 - [code-executor](https://github.com/bazinga012/mcp_code_executor) - An MCP server that allows LLMs to execute Python code within a specified Conda environment
 - [code-sandbox-mcp](https://github.com/Automata-Labs-team/code-sandbox-mcp) - An MCP server to create secure code sandbox environment for executing code within Docker containers
 - [Figma](https://github.com/Figma-Linux/figma-mcp-server) - A server that allows Claude to interact with Figma files
+- [AgentFirmware](https://github.com/SweetKenneth/agentfirmware-mcp) - One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run.
 
 ## File Systems
 
