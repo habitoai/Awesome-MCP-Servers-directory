@@ -39,6 +39,7 @@ Model Context Protocol (MCP) servers are interfaces that allow AI models to inte
 - [Version Control](#version-control)
 - [Workflow Automation](#workflow-automation)
 
+- [SameFont AI](https://github.com/windycylind/samefont-ai-mcp) - Stateless read-only remote MCP server (`https://samefontai.com/mcp`) for planning font-preserving image text edits, text removal, and local redaction.
 ## AI Services
 
 MCP servers related to AI Services
